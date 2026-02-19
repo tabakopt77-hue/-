@@ -1,0 +1,5 @@
+{
+  "name": "TeleShop AI Importer",
+  "description": "Умная витрина, которая превращает посты из Telegram в красивый каталог товаров с автоматическим расчетом наценки с помощью Gemini AI.",
+  "requestFramePermissions": []
+}
